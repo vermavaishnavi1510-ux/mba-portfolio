@@ -1,0 +1,75 @@
+---
+title: "Vaishnavi Verma"
+subtitle: "MBA Candidate | Business Operations & Strategy"
+format:
+  html:
+    theme: cosmo
+    toc: false
+    page-layout: full
+---
+
+## About Me
+
+I am a Master of Business Administration (MBA) candidate at University Canada West in Vancouver, Canada. I currently work in retail operations at Walmart Canada, where I support operational efficiency and customer satisfaction in a fast-paced environment.
+
+Prior to relocating to Canada, I gained professional experience in India as a Supervisor, Area Head, and Business Development Manager. These roles strengthened my leadership skills, operational planning capabilities, and strategic thinking. I am passionate about improving processes, supporting team performance, and contributing to sustainable business growth.
+
+---
+
+## Education
+
+**Master of Business Administration (MBA)**  
+University Canada West  
+Expected Graduation: 2026  
+
+---
+
+## Professional Experience
+
+### Walmart Canada
+
+**OMNI Department Associate (Current)**  
+- Manage online order fulfillment ensuring accuracy and efficiency  
+- Coordinate with departments to maintain product availability  
+- Contribute to smooth daily store operations  
+
+**Self-Checkout Attendant (1 Year)**  
+- Assisted customers with checkout systems  
+- Resolved technical issues and reduced wait times  
+- Maintained service quality in a high-volume environment  
+
+---
+
+### Previous Experience – India
+
+**Supervisor / Area Head**  
+- Managed daily operations and supervised team performance  
+- Improved workflow efficiency and monitored operational targets  
+
+**Business Development Manager**  
+- Identified new business opportunities  
+- Developed client relationships and supported revenue growth  
+- Conducted market research to support strategic decisions  
+
+---
+
+## Key Skills
+
+### Business & Management
+- Operations Management  
+- Team Leadership  
+- Customer Experience Management  
+- Business Development  
+- Strategic Thinking  
+
+### Technical Skills
+- Microsoft Excel  
+- Basic Data Analysis  
+- R (Academic Use)  
+- Quarto & Markdown  
+
+---
+
+*This webpage was developed using Quarto and refined with assistance from ChatGPT (OpenAI, 2026). The content has been reviewed and personalized to ensure accuracy and authenticity.*
+
+---

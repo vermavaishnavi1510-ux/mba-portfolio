@@ -1,0 +1,38 @@
+---
+title: "Appendix – LLM Draft and Reflection"
+format:
+  html:
+    theme: cosmo
+    toc: false
+---
+## LLM-Generated Draft
+
+An initial outline and sample content for this portfolio webpage were generated using ChatGPT (OpenAI, 2026). The draft included structured sections such as About Me, Education, Professional Experience, and Key Skills.
+
+---
+
+## Revisions and Personalization
+
+The following modifications were made:
+
+- Rewrote the About Me section to reflect my authentic professional goals.
+- Adjusted experience descriptions to ensure factual accuracy.
+- Improved clarity and professionalism of language.
+- Structured formatting according to Quarto best practices.
+
+---
+
+## Reflection on LLM Use
+
+ChatGPT was used as a brainstorming and drafting support tool. The final content was critically reviewed, edited, and refined to ensure authenticity and alignment with my academic and professional background.
+
+---
+
+## References
+
+OpenAI. (2026). *ChatGPT* (Feb 15 version) [Large language model]. https://chat.openai.com/
+
+Posit. (2024). *Quarto documentation*. https://quarto.org/docs/
+---
+
+## 
